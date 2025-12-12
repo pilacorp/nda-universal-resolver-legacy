@@ -427,6 +427,6 @@ services:
       - universal-resolver
 
   driver-did-nda:
-    image: hub.ndachain.vn/library/nda-resolver-driver-dev:latest
+    image: ghcr.io/pilacorp/driver-did-nda:1.0.0
     ports:
       - "8165:8080"

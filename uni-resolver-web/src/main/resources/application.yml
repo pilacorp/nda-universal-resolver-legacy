@@ -416,4 +416,4 @@ uniresolver:
     - pattern: "^(did:nda:.+)$"
       url: ${uniresolver_web_driver_url_did_nda:http://driver-did-nda:8080/1.0/identifiers/$1}
       testIdentifiers:
-        - did:nda:testnet:0x86977f96a4f0973819d204541b1d9d48424302d9
+        - did:nda:0x8c05abb015f5778ddeb0d0fa236fb8950f7bb637
