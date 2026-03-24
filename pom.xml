@@ -101,7 +101,7 @@
 		<!-- Spring Versions -->
 
 		<springframework.version>6.2.9</springframework.version>
-		<fasterxml.jackson.version>2.19.2</fasterxml.jackson.version>
+		<fasterxml.jackson.version>2.21.1</fasterxml.jackson.version>
 
 		<!-- OpenAPI Versions -->
 
